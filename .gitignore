@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Xcode / CocoaPods
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Android / Gradle
+.gradle/
+local.properties
+build/
+.idea/
+
+# Archive artifacts
+*.cpgz
